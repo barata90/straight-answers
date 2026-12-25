@@ -176,10 +176,13 @@ def measures() -> list[dict]:
 
 
 def pages() -> list[dict]:
-    question = lambda i, t, at: visual(
-        i, "slicer", at, "Question", {"slicerMode": "dropdown", "singleSelect": True}, field=col(t, "Question"), selection=pick(SHOPS)
-    )  # noqa: E731
-    kpi = lambda i, n, at, k: visual(i, "kpi", at, n, {"compare": "against", "compareLabel": "in wave 3"}, values=m(f"last_{k}"), target=m(f"first_{k}"))  # noqa: E731
+    def question(i: str, table: str, at: tuple) -> dict:
+        look = {"slicerMode": "dropdown", "singleSelect": True}
+        return visual(i, "slicer", at, "Question", look, field=col(table, "Question"), selection=pick(SHOPS))
+
+    def kpi(i: str, name: str, at: tuple, k: str) -> dict:
+        return visual(i, "kpi", at, name, {"compare": "against", "compareLabel": "in wave 3"}, values=m(f"last_{k}"), target=m(f"first_{k}"))
+
     return [
         {"id": "tracking", "name": "Tracking", "visuals": [
             text("t_text", (0, 0, 9, 4), "How often do people still hold back?", "Pick a question. The figures at the top compare the last wave, in September, with wave 3 in May."),
