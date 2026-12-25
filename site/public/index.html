@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Straight Answers: can you trust this survey?</title>
+<meta name="description" content="35,512 online panel interviews from the UAE, Saudi Arabia and Indonesia, checked, weighted and turned into an answer. With a small AI model that decides whether a respondent is real.">
+<meta property="og:title" content="Straight Answers: can you fool a survey panel?">
+<meta property="og:description" content="Fill in twenty questions without paying attention. An AI model trained on real interviews says whether it believes you.">
+<meta property="og:image" content="https://straight-answers.vercel.app/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="marks" aria-label="Chapters">
+  <a href="#sheet"><i></i><span>Fool the panel</span></a><a href="#answer"><i></i><span>The answer</span></a><a href="#jump"><i></i><span>The jump</span></a><a href="#rule"><i></i><span>The rule</span></a><a href="#fakes"><i></i><span>The fakes</span></a><a href="#weights"><i></i><span>The weights</span></a><a href="#who"><i></i><span>Who</span></a><a href="#advice"><i></i><span>Advice</span></a><a href="#nusabi"><i></i><span>NusaBI</span></a>
+</nav>
+<div class="wrap">
+<header class="top"><strong><a href="/">Straight Answers</a></strong><a href="/report">Dashboard in NusaBI</a><a href="/job-ad">The job ad, line by line</a><a href="https://github.com/barata90/straight-answers">Code</a></header>
+<main id="main">
+
+<div class="hero" id="sheet">
+  <div class="say">
+    <h1>Can you fool a survey panel?</h1>
+    <p class="lead">Fill in this sheet the way somebody does who only wants the reward. A small AI model, trained on <span data-n="interviews" data-f="count">35,512</span> real interviews, decides whether it believes you. It runs in your browser, and nothing you mark leaves it.</p>
+    <fieldset class="pick" id="markets"><legend>You live in</legend></fieldset>
+    <div><p class="label">Too lazy to click? Let something else fill it in.</p>
+      <div class="pick" id="presets"><button data-fill="same">One answer everywhere</button><button data-fill="random">Click at random</button><button data-fill="zigzag">Up and down</button><button data-fill="ai">Let an AI pretend</button><button data-fill="clear">Clear</button></div></div>
+    <div class="verdict" id="verdict" role="status"><h3>The sheet is empty</h3><p>Mark all twenty rows, or press a button.</p></div>
+  </div>
+  <form class="sheet" id="grid" aria-label="Twenty survey questions"><p class="ask">Thinking about the last 7 days, how often have you done the following to protect yourself or others from COVID-19?</p><div class="scale" aria-hidden="true"><span></span><span>Not at all</span><span>Rarely</span><span>Some&shy;times</span><span>Fre&shy;quently</span><span>Always</span></div></form>
+</div>
+
+<section id="answer">
+  <h2>What a client wants to know: are shoppers coming back?</h2>
+  <p class="lead">Yes, and most of all in the two Gulf markets. Between May and September 2020 the share of adults who frequently or always avoided shops fell by <span class="num" data-n="tracking.lines.UAE change.points" data-f="drop">19</span> points in the UAE (95% interval <span data-n="tracking.lines.UAE change.high" data-f="drop">14</span> to <span data-n="tracking.lines.UAE change.low" data-f="drop">24</span>), by <span class="num" data-n="tracking.lines.Saudi Arabia change.points" data-f="drop">15</span> in Saudi Arabia (<span data-n="tracking.lines.Saudi Arabia change.high" data-f="drop">10</span> to <span data-n="tracking.lines.Saudi Arabia change.low" data-f="drop">20</span>) and by <span class="num" data-n="tracking.lines.Indonesia change.points" data-f="drop">6</span> in Indonesia (<span data-n="tracking.lines.Indonesia change.high" data-f="drop">2</span> to <span data-n="tracking.lines.Indonesia change.low" data-f="drop">11</span>). In September half of the adults in the UAE and Saudi Arabia still held back.</p>
+  <figure><figcaption><h3>Frequently or always avoided going to shops</h3><p class="small">Weighted share of adults, twelve waves of about 1,000 online interviews per market. The bands are 95% intervals.</p></figcaption><div id="c-track"></div></figure>
+  <p style="margin-top:1.4rem">Notice the first two waves in the UAE. A report that starts there finds a fall of only 12 points, and it has to explain why shoppers suddenly hid in May. I think they did not.</p>
+</section>
+
+<section id="jump">
+  <h2>The biggest change in the UAE was probably in the panel</h2>
+  <p>Between waves 2 and 3 the shop figure jumps by <span class="num" data-n="tracking.moves.1.points" data-f="rise">11</span> points. The test calls it significant even after correction for 33 comparisons. But look at the other nineteen questions.</p>
+  <div class="two wide-left">
+    <figure><figcaption><h3>Change of all twenty answers in the same two weeks</h3><p class="small">Points, wave 2 to wave 3. One circle is one question.</p></figcaption><div id="c-jump"></div></figure>
+    <figure><figcaption><h3>Who answered in the UAE</h3><p class="small">Share of interviews, before weighting.</p></figcaption><div class="scroll" tabindex="0" role="region" aria-label="Who answered in the UAE"><table><thead><tr><th>Sign</th><th>Waves 1, 2</th><th>Waves 3 to 12</th></tr></thead><tbody>
+      <tr><th>Retired, and under 45</th><td data-n="panel.signs.UAE.retired.early" data-f="pct1">3.1%</td><td data-n="panel.signs.UAE.retired.late" data-f="pct1">0.3%</td></tr>
+      <tr><th>Works part time</th><td data-n="panel.signs.UAE.part.early" data-f="pct1">18.0%</td><td data-n="panel.signs.UAE.part.late" data-f="pct1">10.5%</td></tr>
+      <tr><th>Rarely or never does four of seven basics, such as washing hands</th><td data-n="panel.signs.UAE.refuses.early" data-f="pct1">7.7%</td><td data-n="panel.signs.UAE.refuses.late" data-f="pct1">1.4%</td></tr>
+      <tr><th>Odd to the AI model</th><td data-n="panel.signs.UAE.odd.early" data-f="pct1">8.4%</td><td data-n="panel.signs.UAE.odd.late" data-f="pct1">4.3%</td></tr>
+    </tbody></table></div></figure>
+  </div>
+  <p style="margin-top:1.4rem">Seventeen of twenty answers rise by more than ten points at once. Habits do not change like that in a fortnight. Saudi Arabia and Indonesia, asked in the same weeks, stay where they were, and none of these signs changes there by this much. The likely cause is a new sample source or stricter screening. The published file does not say. So I start every trend at wave 3, and I would call the fieldwork team before I called the client.</p>
+</section>
+
+<section id="rule">
+  <h2>One textbook rule would throw out most of Saudi Arabia</h2>
+  <div class="two">
+    <div><p>A common check for bad interviews looks for impossible answers. An adult who lives in a home of three cannot live with three children. In Saudi Arabia <span class="num" data-n="household.Saudi Arabia.impossible" data-f="pct">59%</span> of the interviews break this rule.</p>
+      <p>Are they bad interviews? The AI model, which never sees the household questions, finds <span data-n="household.Saudi Arabia.odd_if_impossible" data-f="pct1">4.1%</span> of them odd, and <span data-n="household.Saudi Arabia.odd_if_possible" data-f="pct1">5.8%</span> of the others. In the UAE I could not measure a difference. These people answered the other questions like everybody else.</p>
+      <p>So the fault is probably in the question. It asks for the size of the household and then for the people in it under 18, and many seem to have counted something else. I would keep the people, drop the variable from every table, and ask it differently next time.</p></div>
+    <div><figure style="margin-top:0"><figcaption><h3>As many children as people in the home, or more</h3><p class="small">Share of interviews with both answers.</p></figcaption><div id="c-house"></div></figure>
+      <h3 style="margin-top:2rem">How I would ask it</h3><p class="small" style="color:inherit">1. Counting yourself, how many people sleep in your home on most nights?<br>2. Of these <em>[number]</em> people, how many are under 18? <em>The survey accepts 0 up to one less than the number.</em><br>Before fieldwork: ten test interviews in Arabic and English, with people saying aloud whom they count.</p></div>
+  </div>
+</section>
+
+<section id="fakes">
+  <h2>Lazy fakes are easy. A good bot walks through.</h2>
+  <p>Nobody knows which real interviews are fake, so a check cannot be tested on them. I planted <span data-n="fakes.each" data-f="count">1,500</span> fakes of each of seven kinds, and counted how many each check finds. The AI checks may point at no more than 5% of the real interviews.</p>
+  <figure><figcaption><h3>Share of planted fakes that are found</h3></figcaption><div class="scroll" id="c-fakes" tabindex="0" role="region" aria-label="Share of planted fakes that are found"></div></figure>
+  <div class="two" style="margin-top:1.8rem">
+    <div><h3>What the model is</h3><p style="margin-top:.4rem">A neural network with about 45,000 weights. It hides one answer, guesses it from the other nineteen, and measures its own surprise. It learns from real interviews only, so nobody has to show it what a fake looks like. Each interview is judged by a model that has not seen it.</p></div>
+    <div><h3>Why not teach it with examples of fakes?</h3><p style="margin-top:.4rem">I tried. A classifier finds <span data-n="fakes.kinds.random.taught_seen" data-f="pct">91%</span> of random clickers when it has seen some, and <span data-n="fakes.kinds.random.taught_unseen" data-f="pct">5%</span> when they are new to it. Fraud is always new. And the best bot, the one that knows how answers hang together, gets past everything in <span data-n="fakes.kinds.persona.either" data-f="miss">84%</span> of cases. Answers alone will not stop it. That takes device checks, time per page and open questions.</p></div>
+  </div>
+  <p>The rule and the model together would flag <span data-n="fakes.real.UAE.either" data-f="pct">13%</span> of the real interviews in the UAE, <span data-n="fakes.real.Saudi Arabia.either" data-f="pct">14%</span> in Saudi Arabia and <span data-n="fakes.real.Indonesia.either" data-f="pct">9%</span> in Indonesia. A flag is a reason to look, not to delete: some people really do always wash their hands. When I take all of them out and weight again, no shop figure since wave 3 moves by more than 3 points, and the trend stays. So they stay in.</p>
+</section>
+
+<section id="weights">
+  <h2>A thousand interviews in the UAE are worth <span data-n="weights.UAE.worth_of_1000" data-f="count">644</span></h2>
+  <div class="two">
+    <div><p>Older adults are hard to reach online. People aged 45 and over are 15% of the interviews in the UAE and 22% after weighting. Some weights grow to almost 10, so one person speaks for ten. That widens every interval. I count it in every test on this page.</p>
+      <p>It also changes what fieldwork has to deliver. To notice a real move from 55% to 50% in Indonesia, a wave needs <span class="num" data-n="weights.Indonesia.needed" data-f="count">1,573</span> interviews. In the UAE the same move needs <span class="num" data-n="weights.UAE.needed" data-f="count">2,424</span>. The more older adults fieldwork finds, the smaller that gap gets.</p>
+      <h3 style="margin-top:1.6rem">Cells that were short in wave 12</h3><div class="scroll" id="c-quota" tabindex="0" role="region" aria-label="Cells that were short in wave 12"></div></div>
+    <form class="calc" id="calc"><h3>How many interviews do you need?</h3>
+      <div class="pick" style="margin-top:.8rem" id="calc-market"></div>
+      <label>Share today: <output id="o-now">55%</output><input type="range" id="r-now" min="5" max="95" value="55"></label>
+      <label>Smallest move worth knowing: <output id="o-move">5 points</output><input type="range" id="r-move" min="2" max="20" value="5"></label>
+      <p class="big" id="o-need" role="status">2,424 per wave</p><p class="small" id="o-why">With 80% power, 5% error, two separate samples, and the weights of this market.</p></form>
+  </div>
+</section>
+
+<section id="who">
+  <h2>In Saudi Arabia the gap between women and men closed</h2>
+  <p>Over all ten waves women avoided shops more than men in every market, by <span data-n="who.Indonesia.0.points" data-f="rise">8</span> to <span data-n="who.Saudi Arabia.0.points" data-f="rise">12</span> points when age, work and wave are held equal. A report could stop there and be wrong. In May and June Saudi women were <span class="num" data-n="gaps.women.Saudi Arabia.0.points" data-f="rise">21</span> points ahead of men. By September nothing of that was left. In the last three waves the difference is one of age: people of 45 and over hold back more, by <span data-n="gaps.older.UAE.2.points" data-f="rise">7</span> to <span data-n="gaps.older.Saudi Arabia.2.points" data-f="rise">11</span> points.</p>
+  <div class="two">
+    <figure><figcaption><h3>Women against men, avoiding shops</h3><p class="small">Difference in points with its 95% interval, in three periods.</p></figcaption><div id="c-women"></div></figure>
+    <figure><figcaption><h3>In the UAE and Saudi Arabia, shops are the largest part of "staying in"</h3><p class="small">What moves together with "avoided going out in general". Johnson's relative weights add up to 100%.</p></figcaption><div id="c-drivers"></div></figure>
+  </div>
+  <figure><figcaption><h3>Four kinds of people, and one that grew</h3><p class="small">Weighted share of adults in wave 3 (hollow) and wave 12 (filled). Factor analysis found three themes in the answers. Four groups came back most reliably when people were drawn again.</p></figcaption><div id="c-seg"></div></figure>
+  <p style="margin-top:1.2rem">The group to watch keeps its hands clean and sees friends again. In Saudi Arabia it grew from <span data-n="segments.groups.3.first.Saudi Arabia" data-f="pct">7%</span> to <span data-n="segments.groups.3.last.Saudi Arabia" data-f="pct">24%</span> of adults in four months. Only <span data-n="segments.groups.3.answers.q16" data-f="pct">21%</span> of this group still avoid shops, against <span data-n="segments.groups.0.answers.q16" data-f="pct">76%</span> of the most careful group.</p>
+</section>
+
+<section id="advice">
+  <h2>What I would tell the client</h2>
+  <ul class="advice">
+    <li><h3>Plan for a return in steps</h3><p>The fall is steady, about two points per wave in the Gulf. In September half of the adults there still avoided shops.</p></li>
+    <li><h3>Win back people over 45</h3><p>They hold back most in all three markets, and in the Gulf they also clean surfaces and avoid crowds more often than people aged 25 to 34. In Saudi Arabia, stop planning for a gap between women and men.</p></li>
+    <li><h3>Do not react to one wave</h3><p>Of 33 moves from one wave to the next, two pass the test, and one of these two is probably the panel. Decide on three waves.</p></li>
+    <li><h3>Pay for older respondents</h3><p>In wave 12 the UAE sample was 56 interviews short among men over 45 and women over 55. Fill these three cells before you buy a larger sample.</p></li>
+  </ul>
+  <h3 style="margin-top:2.6rem">What this cannot say</h3>
+  <p style="margin-top:.4rem">These are twelve separate samples, so I can follow the population but not a person. The file has no starting time, so I could not test for speeding; the check for it is written and waits for a file that has one. People report what they do, and nobody watched them. An online panel misses those who are not online. YouGov does not publish which margins its weights use, and I could not rebuild them from gender, age and region. The interviews are from 2020: this is about method, and no picture of shoppers today.</p>
+</section>
+
+<section id="nusabi">
+  <h2>The dashboard runs in a tool I built</h2>
+  <div class="two">
+    <div><p>NusaBI is my own business intelligence application. It has a data model, a measure language close to DAX, and cross-filtering, and it works inside the browser, so the data never go to a server. The survey report has four pages: tracking, who holds back, interview quality, and the quota monitor for fieldwork.</p><p>Press "Edit this report" and it is yours to change.</p><p><a class="go" href="/report">Open the live report</a></p>
+      <h3 style="margin-top:2.2rem">Or ask an AI assistant</h3><p style="margin-top:.4rem">Connect Claude, Copilot or another assistant to <code>https://straight-answers.vercel.app/api/mcp</code>. It can look up shares, test differences, plan a sample and judge an interview. The numbers come from tested code, small groups come with a warning, and it cannot reach a single respondent.</p>
+      <p><a href="data/straight-answers-tables.xlsx">Banner tables in Excel</a>, with letters for significant differences, the way research agencies deliver them.</p></div>
+    <a class="shot" href="/report"><img src="report.webp" width="1400" height="1050" alt="The tracking page of the NusaBI report, with a question picker, three key figures and a line chart of twelve waves" loading="lazy"></a>
+  </div>
+</section>
+</main>
+<footer>
+  <p><strong>Amrin Barata</strong>, statistician at Statistics Indonesia for more than ten years, and master's student in artificial intelligence at Universitas Syiah Kuala. <a href="https://github.com/barata90">GitHub</a>, <a href="https://www.linkedin.com/in/barata-a-81b051b6/">LinkedIn</a>, <a href="mailto:baratalade@gmail.com">baratalade@gmail.com</a></p>
+  <p class="small">Data: Jones, Sarah P., Imperial College London Big Data Analytical Unit and YouGov Plc. 2020, Imperial College London YouGov Covid Data Hub, v1.0, YouGov Plc, April 2020. YouGov offers the files for education and academic research. This is a study project without commercial use. It shows grouped figures only, and neither institution has reviewed it.</p>
+</footer>
+</div>
+<div class="tip" id="tip" hidden></div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+/* The colours of Straight Answers for the reader of NusaBI. */
+:root[data-palette=doha] { --accent: #c2306a; --accent-text: #a8235a; --accent-soft: #fcf1f5; --selected: #c2306a1a; --focus: #1f3a93; }
+.reader-head { background: #a8235a !important; clip-path: none !important; padding-bottom: 0 !important; }
+.reader-tool:hover, .reader-tab[aria-selected=true] { color: #a8235a !important; }

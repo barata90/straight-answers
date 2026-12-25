@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The job ad, line by line. Straight Answers</title>
+<meta name="description" content="Senior Data Analyst, Statistics and Market Research at Timesworld in Dubai: what each line asks for, and where to see it.">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+</head>
+<body><div class="wrap">
+<header class="top"><strong><a href="/">Straight Answers</a></strong><a href="/report">Dashboard in NusaBI</a><a href="/job-ad" aria-current="page">The job ad, line by line</a><a href="https://github.com/barata90/straight-answers">Code</a></header>
+<main id="main">
+<h1 style="margin-top:2rem;max-width:18ch">The job ad, line by line</h1>
+<p class="lead" style="margin-top:1.4rem">I built this project for the opening as <a href="https://www.timesworld.com/careers/senior-data-analyst-statistics-and-market-research">Senior Data Analyst, Statistics and Market Research</a> at Timesworld in Dubai (PRJ-DXB-2266). Here is what each line asks for, and where to see it. Where something is missing, it says so.</p>
+<section style="margin-top:3rem"><h2>What the job involves</h2><div class="scroll" tabindex="0" role="region" aria-label="What the job involves"><table class="job"><thead><tr><th>They ask for</th><th>Where to see it</th></tr></thead><tbody>
+<tr><th>Research design, questionnaires, sampling plans, sample size</th><td>A question that failed in two markets and <a href="/#rule">how I would ask it</a>. A <a href="/#weights">calculator for sample size</a> that counts the weights.</td></tr>
+<tr><th>Analysis of market research, customer experience, opinion and panel data</th><td><span data-n="interviews" data-f="count">35,512</span> panel interviews in three markets, on <a href="/">this site</a>. Customer experience: <a href="https://github.com/barata90/case-study-2-otp-service-delivery">103,904 passenger ratings</a> and <a href="https://github.com/barata90/case-study-3-voc-review-mining-product-backlog">41,396 reviews</a>.</td></tr>
+<tr><th>Missing values, inconsistent answers, outliers, duplicates</th><td>Answers that cannot be true: <a href="/#rule">the household check</a>. Questions that did not apply are left out of the base and never counted as "no".</td></tr>
+<tr><th>Panel quality: speeding, straight-lining, eligibility, fraud</th><td><a href="/#fakes">Seven kinds of fakes</a>, planted and counted. Speeding: the check is <a href="https://github.com/barata90/straight-answers/blob/main/panel/checks.py">written and tested</a>, but the file has no starting time to use it on.</td></tr>
+<tr><th>Weighting, representativeness, sampling limits and bias</th><td>A thousand UAE interviews are <a href="/#weights">worth <span data-n="weights.UAE.worth_of_1000" data-f="count">644</span></a>. Raking in <a href="https://github.com/barata90/straight-answers/blob/main/panel/weights.py">thirty lines</a>. <a href="/#advice">What this cannot say</a>.</td></tr>
+<tr><th>Cross-tabulations, significance tests, subgroups</th><td><a href="data/straight-answers-tables.xlsx">Banner tables in Excel</a> with letters for significant differences. A difference between women and men that <a href="/#who">an average would have hidden</a>.</td></tr>
+<tr><th>Regression, segmentation, factor analysis, driver analysis</th><td><a href="/#who">All four</a>, each on one question a client would ask.</td></tr>
+<tr><th>Repeated waves, tracking studies, panel trends</th><td>Twelve waves, and <a href="/#jump">a jump that was probably the panel</a> and not the market.</td></tr>
+<tr><th>Charts, dashboards, reports, client presentations</th><td>A <a href="/report">live report in NusaBI</a>, the tool I built, and <a href="/#advice">four sentences for the client</a>.</td></tr>
+<tr><th>Work with fieldwork teams on quotas and data issues</th><td>A <a href="/report">quota monitor</a> on the Fieldwork page. At Statistics Indonesia I manage survey fieldwork and data-quality monitoring.</td></tr>
+</tbody></table></div></section>
+<section><h2>What they want to see in a person</h2><div class="scroll" tabindex="0" role="region" aria-label="What they want to see in a person"><table class="job"><thead><tr><th>They ask for</th><th>What I have</th></tr></thead><tbody>
+<tr><th>Degree in statistics or a related field</th><td>Bachelor of Applied Science in Statistics, Politeknik Statistika STIS. Now a master's student in artificial intelligence.</td></tr>
+<tr><th>Three years with market research and panel survey data</th><td>More than ten years at Statistics Indonesia, with socio-economic surveys and the census. That is official statistics and no research agency. This project shows how it carries over.</td></tr>
+<tr><th>Sampling, weighting, tests, intervals, multivariate analysis</th><td>On <a href="/">this site</a>, with the <a href="https://github.com/barata90/straight-answers/tree/main/panel">code</a> and its tests.</td></tr>
+<tr><th>SPSS, or R or Python</th><td>Python here. R as well.</td></tr>
+<tr><th>Excel and respondent-level data</th><td>The banner tables, made from one row per interview.</td></tr>
+<tr><th>Significant or relevant?</th><td>Of 33 moves between waves two are significant, and one of these is <a href="/#jump">probably an artefact</a>. The AI interface answers both questions separately.</td></tr>
+<tr><th>Explain findings to people who are not analysts</th><td>I tried to write every page here for them.</td></tr>
+<tr><th>SQL, Power BI or Tableau</th><td>SQL and a catalogue of key figures for four BI tools in <a href="https://sunday-to-thursday.vercel.app">Sunday to Thursday</a>.</td></tr>
+<tr><th>Multi-country surveys, research panels, longitudinal studies</th><td>Three countries and twelve waves. The waves are separate samples, so nobody is followed over time.</td></tr>
+<tr><th>Quality standards and respondent data</th><td>The interviews stay off this site and out of the repository. Groups under 50 are not shown. The file in your browser holds a model and no people.</td></tr>
+</tbody></table></div></section>
+<section><h2>And one thing they did not ask for</h2><p>A small AI model that judges interviews <a href="/#sheet">in the browser</a>, and <a href="/#nusabi">an interface for AI assistants</a> that gives them tested numbers instead of guesses.</p></section>
+</main>
+<footer><p><strong>Amrin Barata</strong> <a href="https://github.com/barata90">GitHub</a>, <a href="https://www.linkedin.com/in/barata-a-81b051b6/">LinkedIn</a>, <a href="mailto:baratalade@gmail.com">baratalade@gmail.com</a></p><p class="small">An application project. Timesworld did not commission it.</p></footer>
+</div></body></html>

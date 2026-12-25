@@ -1,0 +1,2202 @@
+{
+ "interviews": 35512,
+ "by_market": {
+  "Indonesia": 12138,
+  "UAE": 11924,
+  "Saudi Arabia": 11450
+ },
+ "tracking": {
+  "lines": {
+   "UAE": [
+    {
+     "wave": 1,
+     "value": 62.7284,
+     "low": 58.5332,
+     "high": 66.9236,
+     "people": 967,
+     "worth": 538.853
+    },
+    {
+     "wave": 2,
+     "value": 58.9145,
+     "low": 54.8465,
+     "high": 62.9826,
+     "people": 974,
+     "worth": 574.593
+    },
+    {
+     "wave": 3,
+     "value": 69.6771,
+     "low": 66.1587,
+     "high": 73.1954,
+     "people": 990,
+     "worth": 645.8742
+    },
+    {
+     "wave": 4,
+     "value": 66.8339,
+     "low": 63.2178,
+     "high": 70.45,
+     "people": 1000,
+     "worth": 670.2955
+    },
+    {
+     "wave": 5,
+     "value": 63.3599,
+     "low": 59.789,
+     "high": 66.9308,
+     "people": 1003,
+     "worth": 714.3185
+    },
+    {
+     "wave": 6,
+     "value": 60.3425,
+     "low": 56.9183,
+     "high": 63.7668,
+     "people": 1014,
+     "worth": 785.6622
+    },
+    {
+     "wave": 7,
+     "value": 60.4857,
+     "low": 56.7912,
+     "high": 64.1802,
+     "people": 1001,
+     "worth": 685.3515
+    },
+    {
+     "wave": 8,
+     "value": 58.4259,
+     "low": 54.6934,
+     "high": 62.1585,
+     "people": 1009,
+     "worth": 684.384
+    },
+    {
+     "wave": 9,
+     "value": 54.0475,
+     "low": 50.3068,
+     "high": 57.7882,
+     "people": 1000,
+     "worth": 684.4668
+    },
+    {
+     "wave": 10,
+     "value": 53.5285,
+     "low": 49.432,
+     "high": 57.625,
+     "people": 1006,
+     "worth": 569.2352
+    },
+    {
+     "wave": 11,
+     "value": 54.4505,
+     "low": 50.1814,
+     "high": 58.7196,
+     "people": 955,
+     "worth": 543.7684
+    },
+    {
+     "wave": 12,
+     "value": 50.895,
+     "low": 47.0851,
+     "high": 54.7048,
+     "people": 1005,
+     "worth": 663.2796
+    }
+   ],
+   "UAE change": {
+    "points": -18.7821,
+    "low": -23.968,
+    "high": -13.5962,
+    "p": 0.0
+   },
+   "Saudi Arabia": [
+    {
+     "wave": 1,
+     "value": 74.1823,
+     "low": 71.1466,
+     "high": 77.218,
+     "people": 940,
+     "worth": 773.6487
+    },
+    {
+     "wave": 2,
+     "value": 70.3951,
+     "low": 66.7863,
+     "high": 74.0039,
+     "people": 897,
+     "worth": 609.9022
+    },
+    {
+     "wave": 3,
+     "value": 66.8479,
+     "low": 63.4566,
+     "high": 70.2391,
+     "people": 892,
+     "worth": 738.8413
+    },
+    {
+     "wave": 4,
+     "value": 67.6703,
+     "low": 64.6229,
+     "high": 70.7176,
+     "people": 999,
+     "worth": 897.4136
+    },
+    {
+     "wave": 5,
+     "value": 68.2235,
+     "low": 65.075,
+     "high": 71.372,
+     "people": 987,
+     "worth": 840.2668
+    },
+    {
+     "wave": 6,
+     "value": 60.1049,
+     "low": 56.6898,
+     "high": 63.52,
+     "people": 1006,
+     "worth": 785.2138
+    },
+    {
+     "wave": 7,
+     "value": 60.783,
+     "low": 57.4285,
+     "high": 64.1376,
+     "people": 989,
+     "worth": 801.7895
+    },
+    {
+     "wave": 8,
+     "value": 53.8495,
+     "low": 50.2283,
+     "high": 57.4707,
+     "people": 982,
+     "worth": 729.8825
+    },
+    {
+     "wave": 9,
+     "value": 54.3767,
+     "low": 51.0087,
+     "high": 57.7447,
+     "people": 969,
+     "worth": 838.302
+    },
+    {
+     "wave": 10,
+     "value": 52.151,
+     "low": 48.528,
+     "high": 55.7741,
+     "people": 930,
+     "worth": 729.6028
+    },
+    {
+     "wave": 11,
+     "value": 52.7087,
+     "low": 49.0394,
+     "high": 56.378,
+     "people": 863,
+     "worth": 706.1645
+    },
+    {
+     "wave": 12,
+     "value": 51.5986,
+     "low": 48.1872,
+     "high": 55.0099,
+     "people": 996,
+     "worth": 821.9469
+    }
+   ],
+   "Saudi Arabia change": {
+    "points": -15.2493,
+    "low": -20.0595,
+    "high": -10.4392,
+    "p": 0.0
+   },
+   "Indonesia": [
+    {
+     "wave": 1,
+     "value": 48.3172,
+     "low": 45.2415,
+     "high": 51.3928,
+     "people": 1018,
+     "worth": 1014.9124
+    },
+    {
+     "wave": 2,
+     "value": 43.5222,
+     "low": 40.4395,
+     "high": 46.6048,
+     "people": 1008,
+     "worth": 996.7325
+    },
+    {
+     "wave": 3,
+     "value": 44.9865,
+     "low": 41.9128,
+     "high": 48.0601,
+     "people": 1008,
+     "worth": 1007.0675
+    },
+    {
+     "wave": 4,
+     "value": 46.3888,
+     "low": 43.2962,
+     "high": 49.4815,
+     "people": 1009,
+     "worth": 1000.5157
+    },
+    {
+     "wave": 5,
+     "value": 41.529,
+     "low": 38.4956,
+     "high": 44.5625,
+     "people": 1015,
+     "worth": 1014.3732
+    },
+    {
+     "wave": 6,
+     "value": 43.0756,
+     "low": 40.0117,
+     "high": 46.1396,
+     "people": 1012,
+     "worth": 1005.2395
+    },
+    {
+     "wave": 7,
+     "value": 40.714,
+     "low": 37.6784,
+     "high": 43.7496,
+     "people": 1015,
+     "worth": 1005.5524
+    },
+    {
+     "wave": 8,
+     "value": 42.2318,
+     "low": 39.1512,
+     "high": 45.3124,
+     "people": 994,
+     "worth": 989.075
+    },
+    {
+     "wave": 9,
+     "value": 35.7699,
+     "low": 32.8054,
+     "high": 38.7344,
+     "people": 1015,
+     "worth": 1006.1121
+    },
+    {
+     "wave": 10,
+     "value": 35.2421,
+     "low": 32.3129,
+     "high": 38.1713,
+     "people": 1030,
+     "worth": 1022.611
+    },
+    {
+     "wave": 11,
+     "value": 36.7123,
+     "low": 33.7347,
+     "high": 39.69,
+     "people": 1011,
+     "worth": 1002.937
+    },
+    {
+     "wave": 12,
+     "value": 38.6593,
+     "low": 35.6287,
+     "high": 41.6898,
+     "people": 1003,
+     "worth": 994.5396
+    }
+   ],
+   "Indonesia change": {
+    "points": -6.3272,
+    "low": -10.6436,
+    "high": -2.0108,
+    "p": 0.0041
+   }
+  },
+  "moves": [
+   {
+    "market": "UAE",
+    "from": 1,
+    "to": 2,
+    "points": -3.8139,
+    "p": 0.2008,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 2,
+    "to": 3,
+    "points": 10.7625,
+    "p": 0.0001,
+    "p_corrected": 0.0029,
+    "significant": true,
+    "matters": true
+   },
+   {
+    "market": "UAE",
+    "from": 3,
+    "to": 4,
+    "points": -2.8431,
+    "p": 0.2694,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 4,
+    "to": 5,
+    "points": -3.474,
+    "p": 0.1803,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 5,
+    "to": 6,
+    "points": -3.0174,
+    "p": 0.2319,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 6,
+    "to": 7,
+    "points": 0.1432,
+    "p": 0.9556,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 7,
+    "to": 8,
+    "points": -2.0598,
+    "p": 0.4421,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 8,
+    "to": 9,
+    "points": -4.3784,
+    "p": 0.1044,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 9,
+    "to": 10,
+    "points": -0.519,
+    "p": 0.8545,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 10,
+    "to": 11,
+    "points": 0.922,
+    "p": 0.76,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "UAE",
+    "from": 11,
+    "to": 12,
+    "points": -3.5555,
+    "p": 0.2233,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 1,
+    "to": 2,
+    "points": -3.7872,
+    "p": 0.1155,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 2,
+    "to": 3,
+    "points": -3.5472,
+    "p": 0.1603,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 3,
+    "to": 4,
+    "points": 0.8224,
+    "p": 0.7237,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 4,
+    "to": 5,
+    "points": 0.5532,
+    "p": 0.8046,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 5,
+    "to": 6,
+    "points": -8.1186,
+    "p": 0.0006,
+    "p_corrected": 0.0196,
+    "significant": true,
+    "matters": true
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 6,
+    "to": 7,
+    "points": 0.6782,
+    "p": 0.7813,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 7,
+    "to": 8,
+    "points": -6.9335,
+    "p": 0.0059,
+    "p_corrected": 0.1772,
+    "significant": false,
+    "matters": true
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 8,
+    "to": 9,
+    "points": 0.5272,
+    "p": 0.8345,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 9,
+    "to": 10,
+    "points": -2.2256,
+    "p": 0.3779,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 10,
+    "to": 11,
+    "points": 0.5577,
+    "p": 0.8321,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Saudi Arabia",
+    "from": 11,
+    "to": 12,
+    "points": -1.1101,
+    "p": 0.6641,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 1,
+    "to": 2,
+    "points": -4.795,
+    "p": 0.0309,
+    "p_corrected": 0.8656,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 2,
+    "to": 3,
+    "points": 1.4643,
+    "p": 0.5097,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 3,
+    "to": 4,
+    "points": 1.4024,
+    "p": 0.5284,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 4,
+    "to": 5,
+    "points": -4.8598,
+    "p": 0.0279,
+    "p_corrected": 0.809,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 5,
+    "to": 6,
+    "points": 1.5466,
+    "p": 0.482,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 6,
+    "to": 7,
+    "points": -2.3617,
+    "p": 0.2832,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 7,
+    "to": 8,
+    "points": 1.5179,
+    "p": 0.4915,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 8,
+    "to": 9,
+    "points": -6.4619,
+    "p": 0.0031,
+    "p_corrected": 0.0946,
+    "significant": false,
+    "matters": true
+   },
+   {
+    "market": "Indonesia",
+    "from": 9,
+    "to": 10,
+    "points": -0.5278,
+    "p": 0.804,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 10,
+    "to": 11,
+    "points": 1.4702,
+    "p": 0.4903,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   },
+   {
+    "market": "Indonesia",
+    "from": 11,
+    "to": 12,
+    "points": 1.947,
+    "p": 0.3691,
+    "p_corrected": 1.0,
+    "significant": false,
+    "matters": false
+   }
+  ]
+ },
+ "panel": {
+  "signs": {
+   "UAE": {
+    "retired": {
+     "early": 3.1427,
+     "late": 0.2905,
+     "p": 0.0
+    },
+    "part": {
+     "early": 18.0319,
+     "late": 10.5279,
+     "p": 0.0
+    },
+    "refuses": {
+     "early": 7.728,
+     "late": 1.3924,
+     "p": 0.0
+    },
+    "odd": {
+     "early": 8.4493,
+     "late": 4.3374,
+     "p": 0.0
+    }
+   },
+   "Saudi Arabia": {
+    "retired": {
+     "early": 0.871,
+     "late": 0.9154,
+     "p": 0.8516
+    },
+    "part": {
+     "early": 12.7382,
+     "late": 12.4727,
+     "p": 0.7542
+    },
+    "refuses": {
+     "early": 2.6674,
+     "late": 3.256,
+     "p": 0.1584
+    },
+    "odd": {
+     "early": 4.6815,
+     "late": 5.0661,
+     "p": 0.4775
+    }
+   },
+   "Indonesia": {
+    "retired": {
+     "early": 0.1481,
+     "late": 0.1088,
+     "p": 0.6677
+    },
+    "part": {
+     "early": 22.6555,
+     "late": 22.7749,
+     "p": 0.9067
+    },
+    "refuses": {
+     "early": 1.1352,
+     "late": 1.3449,
+     "p": 0.4232
+    },
+    "odd": {
+     "early": 6.0217,
+     "late": 4.7963,
+     "p": 0.0315
+    }
+   }
+  },
+  "jump": {
+   "UAE": [
+    14.6639,
+    11.5204,
+    16.0603,
+    14.8503,
+    15.9042,
+    15.5792,
+    16.0028,
+    16.3869,
+    1.7081,
+    15.719,
+    15.6731,
+    15.5572,
+    15.081,
+    16.2,
+    17.2396,
+    10.7625,
+    0.6778,
+    3.3857,
+    13.3593,
+    13.3006
+   ],
+   "Saudi Arabia": [
+    2.7075,
+    -1.1469,
+    -0.3236,
+    -1.5976,
+    0.2939,
+    -3.1448,
+    -2.0714,
+    -1.3826,
+    -6.0053,
+    -1.4288,
+    -1.3634,
+    0.5646,
+    -0.101,
+    0.7454,
+    -0.3659,
+    -3.5472,
+    2.5949,
+    0.8029,
+    -2.137,
+    0.8686
+   ],
+   "Indonesia": [
+    1.599,
+    0.9876,
+    2.7131,
+    -0.0689,
+    0.9746,
+    -0.6273,
+    1.4759,
+    -0.0145,
+    2.2983,
+    0.4518,
+    0.8184,
+    -1.124,
+    0.1883,
+    -2.1627,
+    -2.0061,
+    1.4643,
+    -1.0846,
+    0.2036,
+    0.6027,
+    1.9178
+   ]
+  },
+  "by_wave": {
+   "retired": {
+    "UAE": [
+     3.1024,
+     3.1828,
+     0.404,
+     0.1,
+     0.3988,
+     0.4931,
+     0.2997,
+     0.1982,
+     0.2,
+     0.0994,
+     0.3141,
+     0.398
+    ],
+    "Saudi Arabia": [
+     1.0638,
+     0.6689,
+     0.4484,
+     0.7007,
+     1.0132,
+     1.8887,
+     0.7078,
+     0.611,
+     1.1352,
+     1.0753,
+     0.6952,
+     0.8032
+    ],
+    "Indonesia": [
+     0.0982,
+     0.1984,
+     0.0992,
+     0.0,
+     0.0985,
+     0.1976,
+     0.0985,
+     0.2012,
+     0.0,
+     0.2913,
+     0.0989,
+     0.0
+    ]
+   },
+   "odd": {
+    "UAE": [
+     9.1003,
+     7.8029,
+     4.6465,
+     5.1,
+     4.3868,
+     4.0434,
+     4.3956,
+     3.7661,
+     4.3,
+     3.6779,
+     5.3403,
+     3.7811
+    ],
+    "Saudi Arabia": [
+     4.2553,
+     5.1282,
+     4.2601,
+     4.4044,
+     3.3435,
+     4.7714,
+     4.5501,
+     5.2953,
+     4.8504,
+     5.8065,
+     6.3731,
+     7.1285
+    ],
+    "Indonesia": [
+     5.9921,
+     6.0516,
+     4.6627,
+     5.1536,
+     4.6305,
+     5.336,
+     5.3202,
+     5.5332,
+     4.335,
+     3.4951,
+     5.2423,
+     4.2871
+    ]
+   }
+  }
+ },
+ "household": {
+  "UAE": {
+   "asked": 11626,
+   "impossible": 42.7146,
+   "odd_if_impossible": 5.3161,
+   "odd_if_possible": 4.6547,
+   "difference": [
+    -0.1419,
+    1.4649
+   ],
+   "household_of_two": 36.0399
+  },
+  "Saudi Arabia": {
+   "asked": 10801,
+   "impossible": 58.9853,
+   "odd_if_impossible": 4.081,
+   "odd_if_possible": 5.7788,
+   "difference": [
+    -2.5394,
+    -0.8562
+   ],
+   "household_of_two": 37.2743
+  },
+  "Indonesia": {
+   "asked": 11530,
+   "impossible": 2.8968,
+   "odd_if_impossible": 8.3832,
+   "odd_if_possible": 4.7696,
+   "difference": [
+    0.611,
+    6.6163
+   ],
+   "household_of_two": 7.771
+  }
+ },
+ "fakes": {
+  "each": 1500,
+  "kinds": {
+   "random": {
+    "words": "Clicks at random",
+    "rule": 0.0,
+    "model": 98.0,
+    "either": 98.0,
+    "taught_seen": 90.933,
+    "taught_unseen": 4.9934
+   },
+   "straight": {
+    "words": "Gives one answer to everything",
+    "rule": 100.0,
+    "model": 0.0,
+    "either": 100.0,
+    "taught_seen": 6.9645,
+    "taught_unseen": 0.0
+   },
+   "slips": {
+    "words": "One answer to everything, with three changes to hide it",
+    "rule": 0.0,
+    "model": 0.0,
+    "either": 0.0,
+    "taught_seen": 90.9465,
+    "taught_unseen": 32.3731
+   },
+   "zigzag": {
+    "words": "Walks up and down the scale",
+    "rule": 0.0,
+    "model": 100.0,
+    "either": 100.0,
+    "taught_seen": 100.0,
+    "taught_unseen": 93.0667
+   },
+   "copy": {
+    "words": "Copies a real interview and changes three answers",
+    "rule": 0.0,
+    "model": 24.0,
+    "either": 24.0,
+    "taught_seen": 44.4156,
+    "taught_unseen": 33.8961
+   },
+   "toplines": {
+    "words": "Bot that knows how each question is usually answered",
+    "rule": 0.0,
+    "model": 30.4667,
+    "either": 30.4667,
+    "taught_seen": 53.8867,
+    "taught_unseen": 29.3808
+   },
+   "persona": {
+    "words": "Bot that also knows how the answers hang together",
+    "rule": 1.2667,
+    "model": 14.6667,
+    "either": 15.9333,
+    "taught_seen": 15.4762,
+    "taught_unseen": 12.5661
+   }
+  },
+  "real": {
+   "UAE": {
+    "rule": 8.3529,
+    "model": 5.0067,
+    "either": 13.3596
+   },
+   "Saudi Arabia": {
+    "rule": 9.2838,
+    "model": 5.0044,
+    "either": 14.2882
+   },
+   "Indonesia": {
+    "rule": 4.3335,
+    "model": 5.0008,
+    "either": 9.3343
+   }
+  }
+ },
+ "without": {
+  "UAE": [
+   {
+    "wave": 1,
+    "all": 62.7284,
+    "kept": 66.0241,
+    "left": 773
+   },
+   {
+    "wave": 2,
+    "all": 58.9145,
+    "kept": 60.9169,
+    "left": 797
+   },
+   {
+    "wave": 3,
+    "all": 69.6771,
+    "kept": 69.6159,
+    "left": 858
+   },
+   {
+    "wave": 4,
+    "all": 66.8339,
+    "kept": 65.9547,
+    "left": 850
+   },
+   {
+    "wave": 5,
+    "all": 63.3599,
+    "kept": 62.6806,
+    "left": 875
+   },
+   {
+    "wave": 6,
+    "all": 60.3425,
+    "kept": 58.5354,
+    "left": 890
+   },
+   {
+    "wave": 7,
+    "all": 60.4857,
+    "kept": 58.5173,
+    "left": 879
+   },
+   {
+    "wave": 8,
+    "all": 58.4259,
+    "kept": 57.1162,
+    "left": 896
+   },
+   {
+    "wave": 9,
+    "all": 54.0475,
+    "kept": 51.6618,
+    "left": 873
+   },
+   {
+    "wave": 10,
+    "all": 53.5285,
+    "kept": 50.7726,
+    "left": 896
+   },
+   {
+    "wave": 11,
+    "all": 54.4505,
+    "kept": 52.0488,
+    "left": 842
+   },
+   {
+    "wave": 12,
+    "all": 50.895,
+    "kept": 48.4622,
+    "left": 902
+   }
+  ],
+  "Saudi Arabia": [
+   {
+    "wave": 1,
+    "all": 74.1823,
+    "kept": 74.8163,
+    "left": 804
+   },
+   {
+    "wave": 2,
+    "all": 70.3951,
+    "kept": 70.2286,
+    "left": 786
+   },
+   {
+    "wave": 3,
+    "all": 66.8479,
+    "kept": 68.0433,
+    "left": 762
+   },
+   {
+    "wave": 4,
+    "all": 67.6703,
+    "kept": 67.885,
+    "left": 856
+   },
+   {
+    "wave": 5,
+    "all": 68.2235,
+    "kept": 68.1233,
+    "left": 856
+   },
+   {
+    "wave": 6,
+    "all": 60.1049,
+    "kept": 58.5078,
+    "left": 866
+   },
+   {
+    "wave": 7,
+    "all": 60.783,
+    "kept": 60.0676,
+    "left": 860
+   },
+   {
+    "wave": 8,
+    "all": 53.8495,
+    "kept": 52.6233,
+    "left": 845
+   },
+   {
+    "wave": 9,
+    "all": 54.3767,
+    "kept": 53.547,
+    "left": 829
+   },
+   {
+    "wave": 10,
+    "all": 52.151,
+    "kept": 49.8789,
+    "left": 788
+   },
+   {
+    "wave": 11,
+    "all": 52.7087,
+    "kept": 51.0423,
+    "left": 729
+   },
+   {
+    "wave": 12,
+    "all": 51.5986,
+    "kept": 49.0169,
+    "left": 833
+   }
+  ],
+  "Indonesia": [
+   {
+    "wave": 1,
+    "all": 48.3172,
+    "kept": 47.7562,
+    "left": 907
+   },
+   {
+    "wave": 2,
+    "all": 43.5222,
+    "kept": 42.318,
+    "left": 904
+   },
+   {
+    "wave": 3,
+    "all": 44.9865,
+    "kept": 45.2411,
+    "left": 915
+   },
+   {
+    "wave": 4,
+    "all": 46.3888,
+    "kept": 45.4701,
+    "left": 908
+   },
+   {
+    "wave": 5,
+    "all": 41.529,
+    "kept": 40.0824,
+    "left": 927
+   },
+   {
+    "wave": 6,
+    "all": 43.0756,
+    "kept": 41.3485,
+    "left": 906
+   },
+   {
+    "wave": 7,
+    "all": 40.714,
+    "kept": 39.4434,
+    "left": 913
+   },
+   {
+    "wave": 8,
+    "all": 42.2318,
+    "kept": 40.3253,
+    "left": 884
+   },
+   {
+    "wave": 9,
+    "all": 35.7699,
+    "kept": 34.8476,
+    "left": 941
+   },
+   {
+    "wave": 10,
+    "all": 35.2421,
+    "kept": 34.5172,
+    "left": 966
+   },
+   {
+    "wave": 11,
+    "all": 36.7123,
+    "kept": 34.7702,
+    "left": 915
+   },
+   {
+    "wave": 12,
+    "all": 38.6593,
+    "kept": 37.0971,
+    "left": 919
+   }
+  ]
+ },
+ "weights": {
+  "UAE": {
+   "effect": 1.5516,
+   "worth_of_1000": 644.4962,
+   "largest": 9.6992,
+   "women": [
+    31.9859,
+    31.04
+   ],
+   "ages": {
+    "18-24": [
+     11.3636,
+     10.6
+    ],
+    "25-34": [
+     44.3811,
+     39.4
+    ],
+    "35-44": [
+     28.7655,
+     28.1
+    ],
+    "45-54": [
+     11.4978,
+     16.0063
+    ],
+    "55+": [
+     3.9919,
+     5.8937
+    ]
+   },
+   "needed": 2424,
+   "needed_plain": 1562
+  },
+  "Saudi Arabia": {
+   "effect": 1.2408,
+   "worth_of_1000": 805.9521,
+   "largest": 6.7878,
+   "women": [
+    36.262,
+    39.5
+   ],
+   "ages": {
+    "18-24": [
+     21.5983,
+     18.8507
+    ],
+    "25-34": [
+     29.3712,
+     25.0002
+    ],
+    "35-44": [
+     31.8428,
+     27.2576
+    ],
+    "45-54": [
+     12.3581,
+     21.208
+    ],
+    "55+": [
+     4.8297,
+     7.6835
+    ]
+   },
+   "needed": 1938,
+   "needed_plain": 1562
+  },
+  "Indonesia": {
+   "effect": 1.0065,
+   "worth_of_1000": 993.5361,
+   "largest": 2.0078,
+   "women": [
+    45.2381,
+    44.9933
+   ],
+   "ages": {
+    "18-24": [
+     36.9089,
+     36.6898
+    ],
+    "25-34": [
+     34.1078,
+     34.1147
+    ],
+    "35-44": [
+     18.2567,
+     18.0908
+    ],
+    "45-54": [
+     8.2221,
+     8.5037
+    ],
+    "55+": [
+     2.5045,
+     2.6011
+    ]
+   },
+   "needed": 1573,
+   "needed_plain": 1562
+  }
+ },
+ "quotas": {
+  "UAE": [
+   {
+    "cell": "Female 55+",
+    "have": 5,
+    "want": 12,
+    "filled": 42.2646
+   },
+   {
+    "cell": "Male 55+",
+    "have": 32,
+    "want": 47,
+    "filled": 67.5089
+   },
+   {
+    "cell": "Male 45-54",
+    "have": 84,
+    "want": 118,
+    "filled": 71.4714
+   },
+   {
+    "cell": "Male 18-24",
+    "have": 68,
+    "want": 72,
+    "filled": 93.9608
+   },
+   {
+    "cell": "Female 35-44",
+    "have": 96,
+    "want": 97,
+    "filled": 99.024
+   },
+   {
+    "cell": "Female 45-54",
+    "have": 46,
+    "want": 43,
+    "filled": 106.152
+   },
+   {
+    "cell": "Male 35-44",
+    "have": 198,
+    "want": 185,
+    "filled": 106.7623
+   },
+   {
+    "cell": "Male 25-34",
+    "have": 292,
+    "want": 270,
+    "filled": 108.0329
+   },
+   {
+    "cell": "Female 18-24",
+    "have": 37,
+    "want": 34,
+    "filled": 108.3157
+   },
+   {
+    "cell": "Female 25-34",
+    "have": 147,
+    "want": 126,
+    "filled": 116.9618
+   }
+  ],
+  "Saudi Arabia": [
+   {
+    "cell": "Female 45-54",
+    "have": 30,
+    "want": 54,
+    "filled": 55.6207
+   },
+   {
+    "cell": "Male 45-54",
+    "have": 93,
+    "want": 157,
+    "filled": 59.1246
+   },
+   {
+    "cell": "Male 55+",
+    "have": 40,
+    "want": 62,
+    "filled": 64.8898
+   },
+   {
+    "cell": "Female 55+",
+    "have": 11,
+    "want": 15,
+    "filled": 73.9013
+   },
+   {
+    "cell": "Female 35-44",
+    "have": 98,
+    "want": 97,
+    "filled": 100.88
+   },
+   {
+    "cell": "Female 18-24",
+    "have": 115,
+    "want": 107,
+    "filled": 107.4019
+   },
+   {
+    "cell": "Female 25-34",
+    "have": 138,
+    "want": 120,
+    "filled": 114.638
+   },
+   {
+    "cell": "Male 25-34",
+    "have": 151,
+    "want": 129,
+    "filled": 117.3972
+   },
+   {
+    "cell": "Male 35-44",
+    "have": 217,
+    "want": 174,
+    "filled": 124.4689
+   },
+   {
+    "cell": "Male 18-24",
+    "have": 103,
+    "want": 81,
+    "filled": 127.6676
+   }
+  ],
+  "Indonesia": [
+   {
+    "cell": "Female 55+",
+    "have": 3,
+    "want": 8,
+    "filled": 37.8329
+   },
+   {
+    "cell": "Male 35-44",
+    "have": 93,
+    "want": 111,
+    "filled": 83.8003
+   },
+   {
+    "cell": "Male 25-34",
+    "have": 166,
+    "want": 190,
+    "filled": 87.5885
+   },
+   {
+    "cell": "Female 18-24",
+    "have": 189,
+    "want": 191,
+    "filled": 98.8926
+   },
+   {
+    "cell": "Female 25-34",
+    "have": 160,
+    "want": 153,
+    "filled": 104.8165
+   },
+   {
+    "cell": "Female 45-54",
+    "have": 31,
+    "want": 29,
+    "filled": 106.4666
+   },
+   {
+    "cell": "Male 45-54",
+    "have": 61,
+    "want": 56,
+    "filled": 108.5899
+   },
+   {
+    "cell": "Female 35-44",
+    "have": 78,
+    "want": 70,
+    "filled": 110.6819
+   },
+   {
+    "cell": "Male 18-24",
+    "have": 197,
+    "want": 177,
+    "filled": 111.3738
+   },
+   {
+    "cell": "Male 55+",
+    "have": 25,
+    "want": 18,
+    "filled": 137.668
+   }
+  ]
+ },
+ "who": {
+  "UAE": [
+   {
+    "term": "Women, against men",
+    "points": 9.9693,
+    "low": 7.3709,
+    "high": 12.5678
+   },
+   {
+    "term": "Aged 18-24, against 25-34",
+    "points": -1.009,
+    "low": -5.652,
+    "high": 3.634
+   },
+   {
+    "term": "Aged 35-44, against 25-34",
+    "points": 3.8044,
+    "low": 1.0151,
+    "high": 6.5938
+   },
+   {
+    "term": "Aged 45-54, against 25-34",
+    "points": 5.3012,
+    "low": 1.6594,
+    "high": 8.943
+   },
+   {
+    "term": "Aged 55+, against 25-34",
+    "points": 1.5087,
+    "low": -4.5851,
+    "high": 7.6026
+   },
+   {
+    "term": "Part time, against full time",
+    "points": 1.4348,
+    "low": -2.5415,
+    "high": 5.4111
+   },
+   {
+    "term": "Student, against full time",
+    "points": 4.3906,
+    "low": -2.2876,
+    "high": 11.0689
+   },
+   {
+    "term": "Not in work, against full time",
+    "points": -1.7179,
+    "low": -5.1577,
+    "high": 1.7219
+   },
+   {
+    "term": "One wave later",
+    "points": -1.9916,
+    "low": -2.4044,
+    "high": -1.5788
+   }
+  ],
+  "Saudi Arabia": [
+   {
+    "term": "Women, against men",
+    "points": 11.7605,
+    "low": 9.2563,
+    "high": 14.2647
+   },
+   {
+    "term": "Aged 18-24, against 25-34",
+    "points": 1.9469,
+    "low": -1.3557,
+    "high": 5.2496
+   },
+   {
+    "term": "Aged 35-44, against 25-34",
+    "points": -1.2593,
+    "low": -3.9203,
+    "high": 1.4017
+   },
+   {
+    "term": "Aged 45-54, against 25-34",
+    "points": 6.586,
+    "low": 3.118,
+    "high": 10.0539
+   },
+   {
+    "term": "Aged 55+, against 25-34",
+    "points": 4.7688,
+    "low": -0.3745,
+    "high": 9.9121
+   },
+   {
+    "term": "Part time, against full time",
+    "points": 1.1004,
+    "low": -2.4202,
+    "high": 4.621
+   },
+   {
+    "term": "Student, against full time",
+    "points": -2.9359,
+    "low": -7.2072,
+    "high": 1.3354
+   },
+   {
+    "term": "Not in work, against full time",
+    "points": -2.9637,
+    "low": -5.8806,
+    "high": -0.0469
+   },
+   {
+    "term": "One wave later",
+    "points": -2.1035,
+    "low": -2.474,
+    "high": -1.733
+   }
+  ],
+  "Indonesia": [
+   {
+    "term": "Women, against men",
+    "points": 8.107,
+    "low": 6.1581,
+    "high": 10.056
+   },
+   {
+    "term": "Aged 18-24, against 25-34",
+    "points": -2.7245,
+    "low": -5.2837,
+    "high": -0.1653
+   },
+   {
+    "term": "Aged 35-44, against 25-34",
+    "points": -0.0981,
+    "low": -2.8701,
+    "high": 2.6739
+   },
+   {
+    "term": "Aged 45-54, against 25-34",
+    "points": 10.8479,
+    "low": 7.1,
+    "high": 14.5959
+   },
+   {
+    "term": "Aged 55+, against 25-34",
+    "points": 11.8981,
+    "low": 5.4381,
+    "high": 18.3581
+   },
+   {
+    "term": "Part time, against full time",
+    "points": -2.5825,
+    "low": -5.0641,
+    "high": -0.1009
+   },
+   {
+    "term": "Student, against full time",
+    "points": -2.7242,
+    "low": -5.9784,
+    "high": 0.53
+   },
+   {
+    "term": "Not in work, against full time",
+    "points": -8.1122,
+    "low": -10.8725,
+    "high": -5.352
+   },
+   {
+    "term": "One wave later",
+    "points": -1.0768,
+    "low": -1.4088,
+    "high": -0.7448
+   }
+  ]
+ },
+ "gaps": {
+  "women": {
+   "UAE": [
+    {
+     "period": "May and June",
+     "points": 9.2767,
+     "low": 4.8052,
+     "high": 13.7481,
+     "p": 0.0
+    },
+    {
+     "period": "July and early August",
+     "points": 13.2197,
+     "low": 9.4495,
+     "high": 16.9899,
+     "p": 0.0
+    },
+    {
+     "period": "Late August and September",
+     "points": 5.2913,
+     "low": 0.3257,
+     "high": 10.2569,
+     "p": 0.0368
+    }
+   ],
+   "Saudi Arabia": [
+    {
+     "period": "May and June",
+     "points": 20.6059,
+     "low": 17.0733,
+     "high": 24.1385,
+     "p": 0.0
+    },
+    {
+     "period": "July and early August",
+     "points": 9.5923,
+     "low": 6.1016,
+     "high": 13.0829,
+     "p": 0.0
+    },
+    {
+     "period": "Late August and September",
+     "points": -0.8992,
+     "low": -5.1392,
+     "high": 3.3407,
+     "p": 0.6776
+    }
+   ],
+   "Indonesia": [
+    {
+     "period": "May and June",
+     "points": 10.8898,
+     "low": 7.3424,
+     "high": 14.4372,
+     "p": 0.0
+    },
+    {
+     "period": "July and early August",
+     "points": 5.5615,
+     "low": 2.505,
+     "high": 8.618,
+     "p": 0.0004
+    },
+    {
+     "period": "Late August and September",
+     "points": 3.5141,
+     "low": 0.0545,
+     "high": 6.9738,
+     "p": 0.0465
+    }
+   ]
+  },
+  "older": {
+   "UAE": [
+    {
+     "period": "May and June",
+     "points": 1.2253,
+     "low": -4.125,
+     "high": 6.5755,
+     "p": 0.6535
+    },
+    {
+     "period": "July and early August",
+     "points": -1.2346,
+     "low": -6.0064,
+     "high": 3.5372,
+     "p": 0.6121
+    },
+    {
+     "period": "Late August and September",
+     "points": 6.9154,
+     "low": 0.8645,
+     "high": 12.9663,
+     "p": 0.0251
+    }
+   ],
+   "Saudi Arabia": [
+    {
+     "period": "May and June",
+     "points": -4.4298,
+     "low": -8.9842,
+     "high": 0.1246,
+     "p": 0.0566
+    },
+    {
+     "period": "July and early August",
+     "points": 3.95,
+     "low": -0.4247,
+     "high": 8.3247,
+     "p": 0.0768
+    },
+    {
+     "period": "Late August and September",
+     "points": 11.2032,
+     "low": 6.0823,
+     "high": 16.324,
+     "p": 0.0
+    }
+   ],
+   "Indonesia": [
+    {
+     "period": "May and June",
+     "points": 9.1512,
+     "low": 3.3679,
+     "high": 14.9345,
+     "p": 0.0019
+    },
+    {
+     "period": "July and early August",
+     "points": 13.6285,
+     "low": 8.6086,
+     "high": 18.6484,
+     "p": 0.0
+    },
+    {
+     "period": "Late August and September",
+     "points": 9.0621,
+     "low": 3.5035,
+     "high": 14.6207,
+     "p": 0.0014
+    }
+   ]
+  }
+ },
+ "drivers": {
+  "UAE": {
+   "explained": 39.4485,
+   "parts": [
+    {
+     "name": "Shops",
+     "share": 37.7078
+    },
+    {
+     "name": "Meeting 3 to 10 people",
+     "share": 15.8352
+    },
+    {
+     "name": "Crowded areas",
+     "share": 13.8742
+    },
+    {
+     "name": "Guests at home",
+     "share": 13.4099
+    },
+    {
+     "name": "Hospitals",
+     "share": 10.3252
+    },
+    {
+     "name": "Public transport",
+     "share": 8.8477
+    }
+   ]
+  },
+  "Saudi Arabia": {
+   "explained": 45.3144,
+   "parts": [
+    {
+     "name": "Shops",
+     "share": 42.2551
+    },
+    {
+     "name": "Meeting 3 to 10 people",
+     "share": 16.476
+    },
+    {
+     "name": "Guests at home",
+     "share": 12.8816
+    },
+    {
+     "name": "Hospitals",
+     "share": 11.548
+    },
+    {
+     "name": "Crowded areas",
+     "share": 8.7882
+    },
+    {
+     "name": "Public transport",
+     "share": 8.051
+    }
+   ]
+  },
+  "Indonesia": {
+   "explained": 45.1737,
+   "parts": [
+    {
+     "name": "Crowded areas",
+     "share": 26.6445
+    },
+    {
+     "name": "Meeting 3 to 10 people",
+     "share": 22.2136
+    },
+    {
+     "name": "Shops",
+     "share": 20.8902
+    },
+    {
+     "name": "Guests at home",
+     "share": 11.4962
+    },
+    {
+     "name": "Public transport",
+     "share": 11.471
+    },
+    {
+     "name": "Hospitals",
+     "share": 7.2844
+    }
+   ]
+  }
+ },
+ "segments": {
+  "people": 26179,
+  "eigenvalues": [
+   6.0981,
+   1.8951,
+   1.2853,
+   0.9966,
+   0.8281,
+   0.7353
+  ],
+  "chance": [
+   1.0466,
+   1.036,
+   1.031,
+   1.0247,
+   1.0196,
+   1.0149
+  ],
+  "factors": 3,
+  "loadings": {
+   "q1": [
+    0.1745,
+    0.4769,
+    -0.0842
+   ],
+   "q2": [
+    0.2263,
+    0.6295,
+    -0.0127
+   ],
+   "q3": [
+    0.2289,
+    0.5131,
+    0.1312
+   ],
+   "q4": [
+    0.1959,
+    0.6188,
+    -0.0516
+   ],
+   "q5": [
+    0.3148,
+    0.4977,
+    0.0331
+   ],
+   "q6": [
+    0.4476,
+    0.2186,
+    0.3144
+   ],
+   "q7": [
+    0.3089,
+    0.2294,
+    0.2006
+   ],
+   "q8": [
+    0.3282,
+    0.306,
+    0.118
+   ],
+   "q11": [
+    0.4955,
+    0.2363,
+    0.2795
+   ],
+   "q12": [
+    0.7447,
+    0.0896,
+    0.2511
+   ],
+   "q13": [
+    0.9086,
+    0.1249,
+    0.0902
+   ],
+   "q14": [
+    0.7624,
+    0.2873,
+    -0.0035
+   ],
+   "q15": [
+    0.4869,
+    0.4674,
+    0.1261
+   ],
+   "q16": [
+    0.4055,
+    0.1694,
+    0.4237
+   ],
+   "q17": [
+    0.1243,
+    -0.0172,
+    0.6448
+   ],
+   "q18": [
+    0.1752,
+    -0.0173,
+    0.6659
+   ],
+   "q19": [
+    0.2808,
+    0.4354,
+    0.2838
+   ],
+   "q20": [
+    0.3959,
+    0.4378,
+    0.2263
+   ]
+  },
+  "stability": {
+   "2": 0.5913,
+   "3": 0.8449,
+   "4": 0.9847,
+   "5": 0.8339,
+   "6": 0.775
+  },
+  "groups": [
+   {
+    "size": {
+     "UAE": 46.525,
+     "Saudi Arabia": 40.8454,
+     "Indonesia": 30.364
+    },
+    "first": {
+     "UAE": 56.7376,
+     "Saudi Arabia": 49.2663,
+     "Indonesia": 34.2267
+    },
+    "last": {
+     "UAE": 40.8163,
+     "Saudi Arabia": 32.7559,
+     "Indonesia": 27.6788
+    },
+    "answers": {
+     "q1": 96.6795,
+     "q2": 99.0075,
+     "q3": 93.9889,
+     "q4": 98.4315,
+     "q5": 97.0326,
+     "q6": 86.6861,
+     "q7": 85.31,
+     "q8": 89.7474,
+     "q11": 85.564,
+     "q12": 90.1519,
+     "q13": 95.1295,
+     "q14": 96.8969,
+     "q15": 97.3382,
+     "q16": 75.9431,
+     "q17": 75.0081,
+     "q18": 74.1118,
+     "q19": 89.865,
+     "q20": 94.6414
+    },
+    "factors": [
+     0.412,
+     0.2456,
+     0.8686
+    ]
+   },
+   {
+    "size": {
+     "UAE": 35.5727,
+     "Saudi Arabia": 30.5807,
+     "Indonesia": 33.8701
+    },
+    "first": {
+     "UAE": 29.9748,
+     "Saudi Arabia": 33.3386,
+     "Indonesia": 37.7478
+    },
+    "last": {
+     "UAE": 37.3766,
+     "Saudi Arabia": 27.5883,
+     "Indonesia": 37.0359
+    },
+    "answers": {
+     "q1": 98.1037,
+     "q2": 98.7066,
+     "q3": 86.9963,
+     "q4": 98.3676,
+     "q5": 95.3561,
+     "q6": 66.1843,
+     "q7": 72.2089,
+     "q8": 82.3009,
+     "q11": 67.9425,
+     "q12": 76.7771,
+     "q13": 98.1099,
+     "q14": 99.4189,
+     "q15": 93.984,
+     "q16": 43.0845,
+     "q17": 8.4431,
+     "q18": 8.2746,
+     "q19": 70.8714,
+     "q20": 82.722
+    },
+    "factors": [
+     0.5171,
+     0.1707,
+     -0.894
+    ]
+   },
+   {
+    "size": {
+     "UAE": 7.4501,
+     "Saudi Arabia": 13.1901,
+     "Indonesia": 13.1273
+    },
+    "first": {
+     "UAE": 6.8219,
+     "Saudi Arabia": 10.5966,
+     "Indonesia": 13.0485
+    },
+    "last": {
+     "UAE": 9.5359,
+     "Saudi Arabia": 15.4016,
+     "Indonesia": 10.5626
+    },
+    "answers": {
+     "q1": 66.4341,
+     "q2": 59.7043,
+     "q3": 45.7609,
+     "q4": 56.3064,
+     "q5": 53.3603,
+     "q6": 41.1845,
+     "q7": 48.1981,
+     "q8": 51.2496,
+     "q11": 36.991,
+     "q12": 43.6662,
+     "q13": 45.6406,
+     "q14": 49.7237,
+     "q15": 49.0993,
+     "q16": 34.3267,
+     "q17": 38.751,
+     "q18": 37.6136,
+     "q19": 37.2817,
+     "q20": 43.7358
+    },
+    "factors": [
+     -0.6395,
+     -2.0442,
+     0.2123
+    ]
+   },
+   {
+    "size": {
+     "UAE": 10.4522,
+     "Saudi Arabia": 15.3839,
+     "Indonesia": 22.6386
+    },
+    "first": {
+     "UAE": 6.4657,
+     "Saudi Arabia": 6.7985,
+     "Indonesia": 14.977
+    },
+    "last": {
+     "UAE": 12.2712,
+     "Saudi Arabia": 24.2542,
+     "Indonesia": 24.7227
+    },
+    "answers": {
+     "q1": 95.9052,
+     "q2": 98.0071,
+     "q3": 81.0249,
+     "q4": 97.4786,
+     "q5": 87.1658,
+     "q6": 36.9198,
+     "q7": 54.5013,
+     "q8": 65.6282,
+     "q11": 31.4554,
+     "q12": 10.1977,
+     "q13": 3.0048,
+     "q14": 46.4335,
+     "q15": 71.3439,
+     "q16": 21.0413,
+     "q17": 19.3517,
+     "q18": 13.7183,
+     "q19": 58.9515,
+     "q20": 63.0404
+    },
+    "factors": [
+     -1.5693,
+     0.5171,
+     -0.4092
+    ]
+   }
+  ]
+ }
+}
