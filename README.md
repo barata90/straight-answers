@@ -62,6 +62,6 @@ Jones, Sarah P., Imperial College London Big Data Analytical Unit and YouGov Plc
 * That the UAE panel changed after wave 2 is my conclusion from the data. The provider has not confirmed it.
 * Neither YouGov nor Imperial College London has reviewed this work.
 
-The code is under the [MIT licence](LICENSE). The licence does not cover the survey data. I built this project with an AI coding assistant.
+The code is under the [MIT licence](LICENSE). The licence does not cover the survey data.
 
 Amrin Barata, statistician at Statistics Indonesia (BPS) and master's student in artificial intelligence at Universitas Syiah Kuala
